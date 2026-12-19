@@ -1,12 +1,32 @@
 ---
 
 import BaseLayout from '../layouts/BaseLayout.astro';
-
+import LearningByDoing from '../components/LearningByDoing.astro';
 
 ---
 
-<BaseLayout title="Accueil">
-	<h1>Mon grand titre test</h1>
-	<h2>Titre secondaire test</h2>
-	<p>paragraphe test</p>
+<BaseLayout title="Accueil" description="page d'accueil de l'association de solidarité et d'aide alimentaire Renfort">
+	<LearningByDoing />
+	<h1>Association de solidarité et d'aide alimentaire</h1>
+
+	<div>
+		<h2>Financement participatif</h2>
+		<p>Aidez-nous à mettre en route le grand programme d'innovation sociale</p>
+		<iframe height="300px" src="https://fr.ulule.com/ureic/widget.html"></iframe>
+	</div>
+	
 </BaseLayout>
+
+<style>
+	@layer page {
+		.learningbydoingagile {
+			background-color: var(--color-bg-surface);
+			padding: var(--space-sm);
+			margin: var(--space-lg) auto;
+			h2 {
+				font-size : 1rem;
+				margin: 0;
+			}
+		}
+	}
+</style>
